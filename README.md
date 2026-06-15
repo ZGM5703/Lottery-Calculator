@@ -2,8 +2,6 @@
 
 An interactive, browser-based lottery number calculator built with vanilla HTML, CSS, and JavaScript — no frameworks, no dependencies, no setup required.
 
-**🔗 Live demo:** `https://ZGM5703.github.io/lottery-calculator/lottery-calculator.html`
-
 ---
 
 ## What it does
